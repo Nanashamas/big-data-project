@@ -1,0 +1,17 @@
+# Environment & secrets
+.env
+
+# Python artifacts
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Raw data files & archives
+*.zip
+*.csv
+data/
+
+# OS files
+.DS_Store

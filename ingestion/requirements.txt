@@ -1,0 +1,6 @@
+boto3==1.44.13
+requests==2.34.2
+python-dotenv==1.1.0
+schedule==1.2.2
+pytest==9.2.0
+responses==0.26.3

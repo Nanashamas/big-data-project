@@ -1,0 +1,12 @@
+{
+  "source_url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/",
+  "ingest_timestamp_utc": "2026-11-28T13:47:12.090798+00:00",
+  "ingest_date": "2026-11-28",
+  "mode": "sample_only",
+  "file_size_bytes": 287905,
+  "sha256_checksum": "1cbc42c0bdb4140b4b76ea3697d7b9a7a3cbdd5cbefd564c6564fd70d789a0dc",
+  "total_raw_record_count": 1000,
+  "domain_record_count": 14,
+  "target_product": "Checking or savings account",
+  "sample_s3_key": "raw/cfpb/sample/complaints_sample.csv"
+}
